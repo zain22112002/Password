@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Generator</title>
+<style>
+body {
+  font-family: Arial;
+  background-color:#cd9494;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+form {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 350px;
+}
+
+h1 {
+  text-align:left;
+  margin-right: 100px;
+}
+
+label {
+  font-weight: bold;
+}
+
+select, input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #8a3a3a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #311f21;
+}
+
+</style>
+</head>
+<body>
+    <h1>Let's Go TO Genarate Our Password</h1>
+        <form>
+            <p1>Please select your preferred options to generate your password.</p1><br><br>
+            <p2>How number of characters you want: </p2>
+            <select>
+                <option>8</option>
+                <option>12</option>
+                <option>16</option>
+                <option>20</option>
+            </select><br><br>
+
+            
+            <lable>Iclude:</lable><br>
+            <input type="checkbox">
+            <label>UpperCase Letters</label><br><br>
+            <input type="checkbox">
+            <label>LowerCase Letters</label><br><br>
+            <input type="checkbox">
+            <label>Numbers</label><br><br>
+            <input type="checkbox">
+            <label>Special Symbols</label><br><br>
+            <button type="button">Generate</button>
+
+            
+        </form>
+</body>
+
+</html> 
